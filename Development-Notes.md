@@ -2,4 +2,5 @@
 
 This page is collection about my experience of development SDAccel applications.
 
-* [[concurrent executing - xcl_dataflow - don't work]]
+* [[note_01 - concurrent executing - xcl_dataflow - don't work]]
+* [[note_02 - concurrent executing - pipe - work]]
