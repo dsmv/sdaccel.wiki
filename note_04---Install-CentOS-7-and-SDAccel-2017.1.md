@@ -140,6 +140,7 @@ Name[en_US]=DocNav
 ## Create work directory and clone git repositories
 
 I recommend to use /xprj directory as main directory for work.
+
 <code>
     $ sudo groupadd dsp
 
