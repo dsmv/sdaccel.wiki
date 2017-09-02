@@ -40,13 +40,12 @@ Two steps:
 * install SDAccel as recommended in UG1238:
 
 https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_1/ug1238-sdx-rnil.pdf
+
 * add Xilinx license file in /opt/Xilinx/
 * add file xilinx-opencl.sh in /etc/profile.d
 
 <code>
     export LM_LICENSE_FILE=/opt/Xilinx/xilinx.lic
-
-    source /opt/Xilinx/SDx/2017.1/settings64.sh
 
     source /opt/Xilinx/ku3_dsa_2017.1-xpr/xbinst/setup.sh
 
@@ -63,6 +62,80 @@ https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_1/ug1023-sdac
 
     $ sudo xbinst -f xilinx:adm-pcie-ku3:2ddr:4.0-xpr -d ku3_dsa_2017.1-xpr
 </code>
+
+## Configure Desktop icons
+
+* add file **run_sdx.sh** in /opt/Xilinx
+* add file **run_docnav.sh** in /opt/Xilinx
+* add file **SDx.desktop** in ~/Desktop
+* add file **docnav.desktop** in ~/Desktop
+ 
+The files are placed here: https://github.com/dsmv/sdaccel/tree/develop/useful
+
+### run_sdx.sh
+
+<code>
+
+source  /opt/Xilinx/SDx/2017.1/settings64.sh
+
+/opt/Xilinx/SDx/2017.1/bin/sdx
+
+</code>
+
+### run_docnav.sh
+
+<code>
+
+source  /opt/Xilinx/SDx/2017.1/settings64.sh
+
+/opt/Xilinx/DocNav/docnav
+
+</code>
+
+### SDx.desktop
+
+<code>
+
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+
+Name=SDx
+
+Comment=Xilinx Sdx
+
+Exec= /opt/Xilinx/run_sdx.sh
+
+Terminal=false
+
+Type=Application
+
+Name[en_US]=SDx
+
+</code>
+
+### docnav.desktop
+
+<code>
+
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+
+Name=DocNav
+
+Comment=Xilinx Sdx
+
+Exec= /opt/Xilinx/run_sdx.sh
+
+Terminal=false
+
+Type=Application
+
+Name[en_US]=DocNav
+
+</code>
+
 
 ## Create work directory and clone git repositories
 
