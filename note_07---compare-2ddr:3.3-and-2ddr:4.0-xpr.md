@@ -1,4 +1,4 @@
-# Note_07 - Compare two dsa package
+# Note_07 - Compare two dsa packages
 
 SDAccel 2017.1 has two package for ADM-PCIe-KU3:
 
