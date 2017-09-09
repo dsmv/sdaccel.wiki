@@ -25,12 +25,10 @@ Test table is a text table with status information:
 * [[check_transfer - preview with table mode]]
 * [[check_transfer - preview without table mode]]
 
-### There are three test class:
+### There are two test class:
 * [TF_CheckTransferOut](https://dsmv.github.io/sdaccel/check_transfer/classTF__CheckTransferOut.html) - check data transfer from HOST to device
-* TF_CheckTransferIn - check data transfer from device to HOST
-* TF_CheckTransferInOut - check data transfer for path: HOST-device-HOST
+* [TF_CheckTransferIn](https://dsmv.github.io/sdaccel/check_transfer/classTF__CheckTransferIn.html) - check data transfer from device to HOST
 
-(only TF_CheckTransferOut is released now)
 
 ### Arguments:
 * **-table** <flag_show> : 1 - show table, 0 - do not show table, default 0
@@ -38,5 +36,25 @@ Test table is a text table with status information:
 * **-file** : fullpath for xclbin, default: "../binary_container_1.xclbin"
 * **-size** : size block of megabytes, default 64
 * **-metric** : 0 - binary: 1MB=2^10=10241024=1048576 bytes 1 - decimal: 1MB=10^6=10001000=1000000 bytes
+* **-mode** :  1 - check input, 2 - check output, 3 - check input and output
+
+## Results:
+
+1 MB = 2^10 = 1024*1024 = 1048576 bytes
+
+Size of block  = 256 MiB = 268435456  bytes
+
+###  Single tests 
+|PCIe| Input [MiB/s] | Output [MiB/s] |
+|----|-------|--------|
+| 2.0| 2048  | 1837   |
+| 3.0| 2889  | 2953   |
+
+###  Input and Output together
+
+|PCIe| Input [MiB/s]| Output [MiB/s]|
+|----|-------|--------|
+| 2.0| 1609  | 1307   |
+| 3.0| 2048  | 2057   |
 
 
