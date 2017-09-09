@@ -35,7 +35,7 @@ Test table is a text table with status information:
 * **-time** : execution time [s], default 10
 * **-file** : fullpath for xclbin, default: "../binary_container_1.xclbin"
 * **-size** : size block of megabytes, default 64
-* **-metric** : 0 - binary: 1MB=2^10=10241024=1048576 bytes 1 - decimal: 1MB=10^6=10001000=1000000 bytes
+* **-metric** : 0 - binary: 1MB=2^10=10241024=1048576 bytes; 1 - decimal: 1MB=10^6=10001000=1000000 bytes
 * **-mode** :  1 - check input, 2 - check output, 3 - check input and output
 
 ## Results:
