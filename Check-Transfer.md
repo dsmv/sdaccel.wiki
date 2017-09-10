@@ -25,7 +25,7 @@ Test table is a text table with status information:
 * [[check_transfer - preview with table mode]]
 * [[check_transfer - preview without table mode]]
 
-### There are two test class:
+### There are two test classes:
 * [TF_CheckTransferOut](https://dsmv.github.io/sdaccel/check_transfer/classTF__CheckTransferOut.html) - check data transfer from HOST to device
 * [TF_CheckTransferIn](https://dsmv.github.io/sdaccel/check_transfer/classTF__CheckTransferIn.html) - check data transfer from device to HOST
 
