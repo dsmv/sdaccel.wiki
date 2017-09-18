@@ -60,7 +60,7 @@ https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_1/ug1023-sdac
 
     $sudo mkdir ku3_dsa_2017.1-xpr
 
-    $ sudo xbinst -f xilinx:adm-pcie-ku3:2ddr:4.0-xpr -d ku3_dsa_2017.1-xpr
+    $ sudo xbinst -f xilinx:adm-pcie-ku3:2ddr-xpr:4.0 -d ku3_dsa_2017.1-xpr
 </code>
 
 ## Configure Desktop icons
